@@ -20,10 +20,10 @@ Finansal sistemlerin ihtiyaçlarına uygun, ölçeklenebilir ve sürdürülebili
 | **Veritabanı & Araçlar** | SQL, Git, REST APIs, WebSocket, C++, Lua. |
 
 ## Öne Çıkan Geliştirme Alanları
-*   **Mobil Uygulamalar:** Flutter framework'ü ile çapraz platform yüksek kaliteli mobil çözümler[cite: 1].
-*   **Web Uygulamaları:** React ve Next.js kullanılarak tasarlanan modern ve performanslı arayüzler[cite: 1].
-*   **Backend & API:** Node.js ve Python ile ölçeklenebilir servisler geliştirme ve API veri modelleme (ER diyagramları)[cite: 1].
-*   **Otomasyon:** Tekrarlayan süreçleri sadeleştiren özel otomasyon çözümleri[cite: 1].
+*   **Mobil Uygulamalar:** Flutter framework'ü ile çapraz platform yüksek kaliteli mobil çözümler.
+*   **Web Uygulamaları:** React ve Next.js kullanılarak tasarlanan modern ve performanslı arayüzler.
+*   **Backend & API:** Node.js ve Python ile ölçeklenebilir servisler geliştirme ve API veri modelleme (ER diyagramları).
+*   **Otomasyon:** Tekrarlayan süreçleri sadeleştiren özel otomasyon çözümleri.
 
 ---
-*İletişim ve profesyonel ağ bağlantısı için [LinkedIn Profilimi](https://www.linkedin.com/in/g%C3%BCray-%C3%B6z%C5%9Feker-92ab5042a) ziyaret edebilir veya guray9307@gmail.com adresinden ulaşabilirsiniz[cite: 1].*
+*İletişim ve profesyonel ağ bağlantısı için [LinkedIn Profilimi](https://www.linkedin.com/in/g%C3%BCray-%C3%B6z%C5%9Feker-92ab5042a) ziyaret edebilir veya guray9307@gmail.com adresinden ulaşabilirsiniz.*
