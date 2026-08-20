@@ -17,7 +17,7 @@ Finansal sistemlerin ihtiyaçlarına uygun, ölçeklenebilir ve sürdürülebili
 | **Mobil Geliştirme** | Flutter, Dart, iOS & Android Entegrasyonu |
 | **Web & Backend** | React, Next.js, Node.js, Python, HTML5, CSS3, JavaScript |
 | **Mimari & Prensipler** | Clean Architecture, SOLID, BLOC, SDLC, Sistem Analizi |
-| **Veritabanı & Araçlar** | SQL, Git, REST APIs, WebSocket, C++, Lua[cite: 1] |
+| **Veritabanı & Araçlar** | SQL, Git, REST APIs, WebSocket, C++, Lua. |
 
 ## Öne Çıkan Geliştirme Alanları
 *   **Mobil Uygulamalar:** Flutter framework'ü ile çapraz platform yüksek kaliteli mobil çözümler[cite: 1].
