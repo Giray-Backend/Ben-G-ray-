@@ -53,7 +53,7 @@ Finansal sistemlerin ihtiyaçlarına uygun, ölçeklenebilir ve sürdürülebili
 ## 📫 İletişime Geçin
 
 - **E-posta:** guray9307@gmail.com[cite: 1]
-- **LinkedIn:** [linkedin.com/in/SENIN_LINKEDIN_KULLANICI_ADIN](https://linkedin.com/in/SENIN_LINKEDIN_KULLANICI_ADIN)[cite: 1]
+- **LinkedIn:** [linkedin.com/in/SENIN_LINKEDIN_KULLANICI_ADIN](www.linkedin.com/in/güray-özşeker-92ab5042a)[cite: 1]
 
 ---
 ⭐️ *Kodlarımı ve projelerimi incelediğiniz için teşekkürler!*
